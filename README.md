@@ -32,7 +32,7 @@ Im not a Dev
 ## 🌐 Socials
 
 [![Linkedin Badge](https://img.shields.io/badge/-Ashwin%20Grey-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/ashwin-p-72a92216a/)]([https://www.linkedin.com/in/ashwin-p-72a92216a/](https://www.linkedin.com/in/ashwin-p-72a92216a/))  
-[![Steam Badge](https://img.shields.io/badge/Steam-%23000000.svg?style=flat-square&logo=steam&logoColor=white&link=https://steamcommunity.com/id/Ashenpain/)]([https://steamcommunity.com/id/Ashenpain/](https://steamcommunity.com/id/Ashenpain/))  
+[![Steam Badge](https://img.shields.io/badge/Steam-%23000000.svg?style=flat-square&logo=steam&logoColor=white&link=https://steamcommunity.com/id/Greyghost27/)]([[[https://steamcommunity.com/id/Greyghost27/](https://steamcommunity.com/id/Greyghost27/)](https://steamcommunity.com/id/Greyghost27/)](https://steamcommunity.com/id/Greyghost27/))  
 
 
 ---
