@@ -3,7 +3,7 @@
 I’m **Ash (Grey)**, a **Designer & Tinkerer** with a background in **Game Design and Development**.  
 Currently a **Freelancer**.  
 I design, build, and experiment with **UI/UX, Concept Art, Digital Art, and AI tools**.  
-Im not a Dev 
+Im not a professional Dev 
 
 ---
 
