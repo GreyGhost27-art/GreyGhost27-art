@@ -68,9 +68,8 @@ Most of what I build lives in private vaults while it is in development. What is
 | Relic | Description |
 |---|---|
 | [**greylabs.space**](https://greylabs.space) | The Grey Labs studio site: sigils, ink and a lot of motion |
-| [Septuple landing page](https://github.com/GreyGhost27-art/Septuple-landing-Page) | Landing page for Septuple |
-| [GreyNet site design](https://github.com/GreyGhost27-art/GreyNet-Site-design) | Website design concept, written in code |
-| [NewGaxaSite](https://github.com/GreyGhost27-art/NewGaxaSite) | Gaxa Tech website redesign |
+| [Septuple landing page](https://septuple.io/) | Landing page for Septuple |
+| [Graphite For Grey labs](https://graphite.greylabs.space/) | Website design concept, written in code |
 
 <img src="assets/divider.svg" width="100%"/>
 
